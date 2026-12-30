@@ -1,0 +1,1 @@
+import{r as s,o as r,p as n,w as p,O as a}from"./index-CG7c-Tlg.js";const l={__name:"EmptyState",props:{description:{type:String,default:"暂无数据"}},setup(e){return(t,i)=>{const o=s("el-empty");return r(),n(o,{description:e.description,"image-size":120},{default:p(()=>[a(t.$slots,"default")]),_:3},8,["description"])}}};export{l as _};
